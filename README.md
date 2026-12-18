@@ -1,4 +1,4 @@
-<img src="./assets/orbit.svg" width="100%" alt="Lucky Rathee — AI Engineer / FDE based in Bahadurgarh, India" />
+<img src="./assets/signal.svg" width="100%" alt="Lucky Rathee — AI Engineer / FDE based in Bahadurgarh, India" />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucky-rathee-b39562250/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
@@ -6,9 +6,16 @@
   <a href="https://github.com/LuckyRathee?tab=repositories"><b>All repositories</b></a>
 </p>
 
-I work on **AI and forward-deployed engineering**, building voice assistants and automation tools that connect language models to desktop apps, browsers, and databases. I’m especially interested in how an assistant decides when to act, when to cite a source, and when to ask a person for help.
+I build **voice agents and automation tools** that connect language models to desktop apps, browsers, and databases.
 
 ## Selected work
+
+<p align="center">
+<a href="https://github.com/LuckyRathee/kisanvaani-Lucky"><img width="49%" src="./assets/work0.svg" alt="KisanVaani — Voice AI for farmers. Five languages · Cited answers"/></a> <a href="https://github.com/LuckyRathee/ULTORN-v1"><img width="49%" src="./assets/work1.svg" alt="ULTRON v1 — Desktop agent. Whisper · MCP · Python"/></a><br><a href="https://github.com/LuckyRathee/Outreach_dashboard"><img width="49%" src="./assets/work2.svg" alt="Digital Patron — Outreach dashboard. React · Playwright"/></a> <a href="https://github.com/LuckyRathee/mehfil-app"><img width="49%" src="./assets/work3.svg" alt="Mehfil — Shared listening. React · Supabase Realtime"/></a><br>
+</p>
+
+<details>
+<summary><b>Behind the projects</b> · How they work</summary>
 
 #### [KisanVaani ↗](https://github.com/LuckyRathee/kisanvaani-Lucky) &nbsp; · &nbsp; Multilingual voice assistant
 
@@ -18,15 +25,7 @@ Farmers can ask about market prices, orders, or cooperative services in five lan
 
 ULTRON turns a spoken request into a series of desktop actions. A coordinating agent discovers available tools through the Model Context Protocol (MCP) and delegates individual steps to specialized agents.
 
-<details>
-<summary>Follow a voice command through ULTRON</summary>
 
-1. **Transcribe** — Whisper converts speech to text.
-2. **Plan** — The coordinating agent breaks the request into tasks.
-3. **Find tools** — MCP clients identify the available operations.
-4. **Execute** — Specialized agents run the relevant desktop actions.
-
-</details>
 
 #### [Digital Patron ↗](https://github.com/LuckyRathee/Outreach_dashboard) &nbsp; · &nbsp; Outreach dashboard
 
@@ -35,6 +34,9 @@ I built a React dashboard for a prospecting workflow that uses Playwright to gat
 #### [Mehfil ↗](https://github.com/LuckyRathee/mehfil-app) &nbsp; · &nbsp; Shared listening
 
 I built a media player that keeps playback in sync across listeners. Supabase Realtime shares playback state between clients, while Framer Motion handles transitions in the React interface.
+
+
+</details>
 
 ## Experience
 
@@ -50,12 +52,19 @@ I built a lead assignment system that respects team quotas and a Telegram voice 
 
 ## Tools I use
 
+<img src="./assets/tools.svg" width="100%" alt="Python, FastAPI, MCP, Playwright, React, Supabase, Docker, n8n, TypeScript, Gemini, Next.js and AWS" />
+
+<details>
+<summary>Full stack by area</summary>
+
 | Area | Tools |
 | --- | --- |
 | Agents and retrieval | Python, MCP, LangChain, Claude, Gemini, Groq, pgvector |
 | Automation | Playwright, Chromium, Apify, n8n, Make, Apps Script |
 | Applications | FastAPI, TypeScript, React, Next.js, Tailwind CSS, Supabase |
 | Infrastructure | Docker, AWS EC2, Google Cloud Run, Caddy, Tailscale |
+
+</details>
 
 ## Research and education
 
